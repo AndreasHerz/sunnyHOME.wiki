@@ -6,11 +6,11 @@
 * GPS-Module BN-180
 * radio module HC-12 SI4463
 #### still missing
-*energy-harvesting module 
+* energy-harvesting module 
 ## Software
 ### used editors
-*Atom
+* Atom
 ### used languages
-*C++
+* C++
 
 
