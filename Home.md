@@ -5,5 +5,12 @@
 * 9V solar cell
 * GPS-Module BN-180
 * radio module HC-12 SI4463
+#### still missing
+*energy-harvesting module 
 ## Software
+### used editors
+*Atom
+### used languages
+*C++
+
 
