@@ -9,7 +9,7 @@
 * energy-harvesting module 
 ## Software
 ### used editors
-* Atom
+* Atom (in combination with PlatformerIO)
 ### used languages
 * C++
 
